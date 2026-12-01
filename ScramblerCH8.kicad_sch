@@ -14869,7 +14869,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 214.63 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -15068,7 +15068,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 290.83 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -15312,7 +15312,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 138.43 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -15607,7 +15607,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 252.73 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -16276,7 +16276,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 328.93 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -16572,7 +16572,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 250.19 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16679,7 +16679,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 364.49 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -16865,7 +16865,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 97.79 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17580,7 +17580,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 212.09 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17782,7 +17782,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 173.99 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17890,7 +17890,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 135.89 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -17998,7 +17998,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 176.53 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -18294,7 +18294,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 288.29 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -18402,7 +18402,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 326.39 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -18510,7 +18510,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 367.03 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -18709,7 +18709,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PAN_AQY21-DIP4_PAN"
+		(property "Footprint" "Eigene:LH1500AT"
 			(at 100.33 124.46 0)
 			(hide yes)
 			(show_name no)
