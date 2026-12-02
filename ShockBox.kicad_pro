@@ -662,7 +662,7 @@
         "uuid": "4b47376b-668c-4a28-8d95-88dd0e1b2e3b"
       }
     ],
-    "used_designators": "U25",
+    "used_designators": "100nF1,U25,10µF1-2",
     "variants": []
   },
   "sheets": [
