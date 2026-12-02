@@ -887,17 +887,17 @@
 						)
 					)
 				)
-				(pin no_connect line
+				(pin bidirectional line
 					(at -7.62 -7.62 0)
 					(length 2.54)
-					(name "NC"
+					(name "S2"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2514,7 +2514,7 @@
 		(pin "1"
 			(uuid "af32dd74-30da-48e9-8152-baf592eb3c07")
 		)
-		(pin "3"
+		(pin "4"
 			(uuid "fe8e3cdc-51f2-4132-a60b-6f943ea20586")
 		)
 		(pin "4"
