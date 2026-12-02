@@ -2526,7 +2526,7 @@
 	)
 	(text "Pullups hier oder am Display!"
 		(exclude_from_sim no)
-		(at 195.58 135.89 0)
+		(at 200.914 164.338 0)
 		(effects
 			(font
 				(size 1.27 1.27)
