@@ -2619,7 +2619,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a99770fc-dac8-4d7c-a9b4-47a1b75b28fc")
