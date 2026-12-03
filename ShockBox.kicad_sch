@@ -3494,9 +3494,9 @@
 				(justify left)
 			)
 		)
-		(pin "Enable Dummy_D10" output
+		(pin "Enable Dummy" output
 			(at 77.47 130.81 0)
-			(uuid "782e6b2b-77fd-4133-ae04-249f74ebf738")
+			(uuid "78e067be-bd93-44f0-9b5a-211f26227a34")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3504,9 +3504,9 @@
 				(justify right)
 			)
 		)
-		(pin "Enable_Scrambler_D11" output
+		(pin "Enable_Scrambler" output
 			(at 77.47 114.3 0)
-			(uuid "727f1409-2b5e-43a2-a6cf-efc65f65f988")
+			(uuid "f0a773a1-3b5c-45d3-8665-ac1cec3c590c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3514,9 +3514,9 @@
 				(justify right)
 			)
 		)
-		(pin "RCLK_PIN14" output
+		(pin "RCLK" output
 			(at 77.47 156.21 0)
-			(uuid "6fbf2c5e-bf48-410e-826a-ccb480b0c49f")
+			(uuid "c6a876a8-57d2-4587-8a39-dd3c96b7b724")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3524,9 +3524,9 @@
 				(justify right)
 			)
 		)
-		(pin "SER_PIN13" output
+		(pin "SER" output
 			(at 77.47 152.4 0)
-			(uuid "fb7b973a-d223-44ac-ae00-07f5e531909b")
+			(uuid "5f8f1970-3416-40a8-a863-66ebc5ed88dc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3534,9 +3534,9 @@
 				(justify right)
 			)
 		)
-		(pin "SRCLK_PIN15" output
+		(pin "SRCLK" output
 			(at 77.47 160.02 0)
-			(uuid "153fc0b2-5bc1-445c-91b9-296a82cfb623")
+			(uuid "cd644df4-095d-4584-be4d-956c42c4e911")
 			(effects
 				(font
 					(size 1.27 1.27)
