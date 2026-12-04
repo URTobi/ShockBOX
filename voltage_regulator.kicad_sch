@@ -3073,7 +3073,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "50k"
 			(at 132.08 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3671,7 +3671,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fac74de9-7f39-4586-aee5-d5462862b4b6")

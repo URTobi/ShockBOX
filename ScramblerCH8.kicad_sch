@@ -11441,6 +11441,12 @@
 		(uuid "57915402-1ce0-4acb-af75-946bf999b7b7")
 	)
 	(junction
+		(at 139.7 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b40b4e4-1378-4608-b19e-376eb5ee307a")
+	)
+	(junction
 		(at 255.27 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11475,6 +11481,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c84c120-3fce-49e4-966d-53cf9b4efd4e")
+	)
+	(junction
+		(at 160.02 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "844c893f-b60b-4f64-916a-0d630328a326")
 	)
 	(junction
 		(at 209.55 177.8)
@@ -11571,6 +11583,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed305d1f-5c08-4a90-9c53-56b6bdda1318")
+	)
+	(junction
+		(at 118.11 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f629ded9-8ab0-41f0-b33a-be3fd0a288c6")
 	)
 	(no_connect
 		(at 133.35 212.09)
@@ -11752,6 +11770,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 62.23) (xy 165.0996 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b38e266-28c8-45ef-8477-784cf56d89a3")
+	)
+	(wire
+		(pts
 			(xy 100.33 212.09) (xy 100.33 242.57)
 		)
 		(stroke
@@ -11842,7 +11870,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.4796 62.23) (xy 165.0996 62.23)
+			(xy 154.94 62.23) (xy 160.02 62.23)
 		)
 		(stroke
 			(width 0)
@@ -12332,6 +12360,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 54.61) (xy 165.0996 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "515d96d8-453e-459e-b1a3-a5f1fe092fa4")
+	)
+	(wire
+		(pts
 			(xy 196.85 57.15) (xy 196.8496 57.15)
 		)
 		(stroke
@@ -12349,6 +12387,16 @@
 			(type default)
 		)
 		(uuid "5247079d-2235-4470-99d4-a39e791a8b7f")
+	)
+	(wire
+		(pts
+			(xy 118.11 49.53) (xy 165.0996 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53b0be67-6f03-40e2-be5a-8345637c29e3")
 	)
 	(wire
 		(pts
@@ -12522,7 +12570,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.4796 54.61) (xy 165.0996 54.61)
+			(xy 135.89 54.61) (xy 139.7 54.61)
 		)
 		(stroke
 			(width 0)
@@ -12772,7 +12820,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 49.53) (xy 165.0996 49.53)
+			(xy 114.3 49.53) (xy 118.11 49.53)
 		)
 		(stroke
 			(width 0)
@@ -14568,7 +14616,7 @@
 	)
 	(hierarchical_label "RCLK_PIN14"
 		(shape input)
-		(at 157.4796 62.23 180)
+		(at 154.94 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14579,7 +14627,7 @@
 	)
 	(hierarchical_label "SER_PIN13"
 		(shape input)
-		(at 157.48 49.53 180)
+		(at 114.3 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14634,7 +14682,7 @@
 	)
 	(hierarchical_label "SRCLK_PIN15"
 		(shape input)
-		(at 157.4796 54.61 180)
+		(at 135.89 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15859,6 +15907,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 160.02 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "381596c9-a8a8-4d26-a31d-7ff776ca3bf7")
+		(property "Reference" "R45"
+			(at 157.988 66.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 160.02 66.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 161.798 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 160.02 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da868db5-ad94-4f36-984b-2162fdec9aa7")
+		)
+		(pin "2"
+			(uuid "b755ee81-57a7-4130-b302-4f8ab54bd119")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 179.07 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -16527,6 +16654,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 139.7 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b8d459a-5c69-4f88-9f5c-25805296ef6e")
+		(property "Reference" "R49"
+			(at 137.668 58.674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 139.7 58.674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 141.478 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 139.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9e3e49a-e283-43e7-b755-541495ae7fa8")
+		)
+		(pin "2"
+			(uuid "585e9075-df52-4882-b71c-5e541d7a3efa")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 140.97 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -16816,6 +17022,84 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59d03641-e3c0-4ac3-a552-6d6d16e4d51e")
+		(property "Reference" "#PWR025"
+			(at 160.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3668a551-dd42-4487-996f-b2594f8b74a2")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -17620,6 +17904,84 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "U22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ae6bb3f-7e49-4ce0-9a6b-046cf9a15ca1")
+		(property "Reference" "#PWR027"
+			(at 118.11 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f31a4cbc-27c4-4ec5-9a10-279b66f4e29c")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -18496,6 +18858,84 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3a3f8ef-3c0b-47c6-b16c-8c16775611b0")
+		(property "Reference" "#PWR026"
+			(at 139.7 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60fab337-c40a-4514-a484-56c0feecb57e")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -19409,6 +19849,85 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 118.11 53.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f238e30c-f5e5-408c-b180-23ecacfbcb09")
+		(property "Reference" "R50"
+			(at 116.078 53.594 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 118.11 53.594 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 119.888 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 118.11 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e9c08b9-29c6-4285-9089-a1cf17e40e2a")
+		)
+		(pin "2"
+			(uuid "c194ad27-36af-448e-9c03-89da01f18ac9")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/25c1bcd1-e9b5-4ec6-9aa4-a7ebc87451ce"
+					(reference "R50")
 					(unit 1)
 				)
 			)

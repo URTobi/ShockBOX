@@ -5309,7 +5309,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470uF/25V"
+		(property "Value" "100uF/25V"
 			(at 163.83 84.074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5381,7 +5381,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
