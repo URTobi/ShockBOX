@@ -1809,6 +1809,210 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "RBT05W24S05:RBT05W24S05"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "RBT05W24S05"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "RBT10W24S05_XPP_XPR"
+				(at 22.098 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "RBT05W24S05"
+				(at 17.272 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RBT05W24S05"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "RBT10W24S05_XPP_XPR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RBT05W24S05_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 33.02 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -7.62) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RBT05W24S05_1_1"
+				(pin power_in line
+					(at 0 0 0)
+					(length 7.62)
+					(name "Vin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "Vout"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1963,282 +2167,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "TRACO POWER TMR-4-1211:TMR_4-1211"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U24"
-				(at 40.64 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TMR 4-1211"
-				(at 40.64 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "footprints:TMR 4_TRP"
-				(at 41.402 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://tracopower.com/tmr4-datasheet/"
-				(at 41.656 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TMR 4-1211"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TMR 4_TRP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TMR_4-1211_0_1"
-				(polyline
-					(pts
-						(xy 7.62 7.62) (xy 7.62 -15.24)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 73.66 -15.24)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 73.66 7.62) (xy 7.62 7.62)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 73.66 -15.24) (xy 73.66 7.62)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 7.62)
-					(name "-VIN(GND)"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "+VIN(VCC)"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "REMOTE_ON/OFF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 81.28 -7.62 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 81.28 0 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TMR_4-1211_1_1"
-				(pin power_out line
-					(at 81.28 -5.08 180)
-					(length 7.62)
-					(name "+VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 81.28 -2.54 180)
-					(length 7.62)
-					(name "-VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2504,16 +2432,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "µController"
-		(exclude_from_sim no)
-		(at 90.17 38.1 0)
-		(effects
-			(font
-				(size 3 3)
-			)
-		)
-		(uuid "15c27132-0a19-4665-be25-316012e61113")
-	)
 	(text "MCU"
 		(exclude_from_sim no)
 		(at 29.21 20.32 0)
@@ -2593,10 +2511,6 @@
 	(no_connect
 		(at 147.32 135.89)
 		(uuid "0e6a926a-ae3c-47d2-bdd4-86008b40022c")
-	)
-	(no_connect
-		(at 97.79 55.88)
-		(uuid "11fa3f97-981d-41ac-aa22-33d244ed8041")
 	)
 	(no_connect
 		(at 172.72 105.41)
@@ -2762,16 +2676,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 53.34) (xy 97.79 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40cb1ba9-3150-4875-89bc-944973263029")
-	)
-	(wire
-		(pts
 			(xy 123.19 90.17) (xy 123.19 81.28)
 		)
 		(stroke
@@ -2922,16 +2826,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 55.88) (xy 179.07 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89ca808b-f364-46f0-9549-5b51c198b6a8")
-	)
-	(wire
-		(pts
 			(xy 86.36 110.49) (xy 86.36 113.03)
 		)
 		(stroke
@@ -2979,16 +2873,6 @@
 			(type default)
 		)
 		(uuid "a0b8ddc2-3ea0-460b-a539-ac84f74f721f")
-	)
-	(wire
-		(pts
-			(xy 190.5 53.34) (xy 179.07 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e3f9ff-e0b1-4892-a307-2ac2d80dd812")
 	)
 	(wire
 		(pts
@@ -3049,16 +2933,6 @@
 			(type default)
 		)
 		(uuid "be2d2bab-d13d-4ac1-ad5f-e28cb5e020e1")
-	)
-	(wire
-		(pts
-			(xy 90.17 50.8) (xy 97.79 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6d27385-6918-4bb3-b9f9-3f1a2726aaa9")
 	)
 	(wire
 		(pts
@@ -3226,12 +3100,12 @@
 	)
 	(hierarchical_label "GND"
 		(shape output)
-		(at 90.17 50.8 180)
+		(at 147.32 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "822df117-585b-417c-b306-d0ec727f69b9")
 	)
@@ -3248,7 +3122,7 @@
 	)
 	(hierarchical_label "12V"
 		(shape output)
-		(at 90.17 53.34 180)
+		(at 106.68 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3337,109 +3211,6 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TRACO POWER TMR-4-1211:TMR_4-1211")
-		(at 97.79 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0d15907e-df30-4e65-ad4a-2f2ac62e5d7f")
-		(property "Reference" "U24"
-			(at 138.43 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "TMR 4-1211"
-			(at 138.43 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "footprints:TMR 4_TRP"
-			(at 139.192 46.736 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://tracopower.com/tmr4-datasheet/"
-			(at 139.446 44.958 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 97.79 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "b5b82454-b1d4-4f0e-ae77-1e3f439483e0")
-		)
-		(pin "8"
-			(uuid "0387a5ae-7577-42dd-88d2-24c1fb8a4f7e")
-		)
-		(pin "3"
-			(uuid "b84daf0a-00bb-445e-919e-b8b09819cc5c")
-		)
-		(pin "5"
-			(uuid "ab0e146a-36e6-407b-9ff9-601c06178ec1")
-		)
-		(pin "2"
-			(uuid "5f185b9c-f02c-4e0f-9043-487a263a8a17")
-		)
-		(pin "7"
-			(uuid "ce46cd34-4f8f-42cf-bb95-53e335150b4b")
-		)
-		(pin "1"
-			(uuid "f3dbe1f3-300e-48a9-a105-d5ff2e903279")
-		)
-		(instances
-			(project "ShockBox"
-				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/91dc0938-c67b-45d1-8c04-3fc21face5d9"
-					(reference "U24")
-					(unit 1)
-				)
-			)
-			(project "Footshock_chamber_gesamt"
-				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
-					(reference "U18")
 					(unit 1)
 				)
 			)
@@ -3609,91 +3380,6 @@
 			(project "Footshock_chamber_gesamt"
 				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 190.5 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2191751c-460b-4979-b882-61c00a5ab025")
-		(property "Reference" "#PWR021"
-			(at 196.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 194.31 53.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f6e8d51-75d7-419b-a9c3-4f73ff0d4789")
-		)
-		(instances
-			(project "ShockBox"
-				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/91dc0938-c67b-45d1-8c04-3fc21face5d9"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-			(project "Footshock_chamber_gesamt"
-				(path "/cc92e8e8-cde1-4f81-98eb-7f29e1919408"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -4636,6 +4322,91 @@
 		)
 	)
 	(symbol
+		(lib_id "RBT05W24S05:RBT05W24S05")
+		(at 106.68 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a08a8324-6506-4e55-93ae-3c22be088e07")
+		(property "Reference" "U25"
+			(at 127 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "RBT05W24S05"
+			(at 127 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "RBT10W24S05_XPP_XPR"
+			(at 128.778 55.118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "RBT05W24S05"
+			(at 123.952 51.562 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4131fc72-27f5-4e14-9a1c-504a3f00b321")
+		)
+		(pin "3"
+			(uuid "fa21d8dd-a707-4eee-a0d6-408dd8069278")
+		)
+		(pin "1"
+			(uuid "e9bd17f1-7bd7-466e-b284-53382467edfd")
+		)
+		(instances
+			(project "ShockBox"
+				(path "/4b47376b-668c-4a28-8d95-88dd0e1b2e3b/91dc0938-c67b-45d1-8c04-3fc21face5d9"
+					(reference "U25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
 		(at 74.93 107.95 180)
 		(unit 1)
@@ -5404,7 +5175,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 190.5 55.88 270)
+		(at 147.32 49.53 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5414,7 +5185,7 @@
 		(dnp no)
 		(uuid "f0a41e3b-84a8-44a4-b3f0-7211cb6a06d8")
 		(property "Reference" "#PWR022"
-			(at 186.69 55.88 0)
+			(at 143.51 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5425,7 +5196,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 195.072 55.88 90)
+			(at 151.892 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5435,7 +5206,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 55.88 0)
+			(at 147.32 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5446,7 +5217,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 55.88 0)
+			(at 147.32 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5228,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 190.5 55.88 0)
+			(at 147.32 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2235,16 +2235,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 35.56) (xy 172.72 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5745a03d-347d-4166-8807-56bfd5d1085e")
-	)
-	(wire
-		(pts
 			(xy 33.02 114.3) (xy 35.56 114.3)
 		)
 		(stroke
@@ -2335,6 +2325,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 35.56) (xy 172.72 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912cb41f-1b50-41e1-ae8f-d18d21d26961")
+	)
+	(wire
+		(pts
 			(xy 30.48 39.37) (xy 30.48 116.84)
 		)
 		(stroke
@@ -2395,7 +2395,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 35.56) (xy 161.29 35.56)
+			(xy 151.13 35.56) (xy 160.02 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2829,7 +2829,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 161.29 40.64 90)
+		(at 160.02 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2840,7 +2840,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f800f8e-b665-439a-a6e4-eb3cf7a1ddaf")
 		(property "Reference" "J11"
-			(at 156.21 40.005 0)
+			(at 154.94 40.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2851,7 +2851,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 158.75 40.005 0)
+			(at 157.48 40.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2862,7 +2862,7 @@
 			)
 		)
 		(property "Footprint" "0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm"
-			(at 161.29 40.64 0)
+			(at 160.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2873,7 +2873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 40.64 0)
+			(at 160.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2884,7 +2884,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 161.29 40.64 0)
+			(at 160.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
